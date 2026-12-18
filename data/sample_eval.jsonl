@@ -1,0 +1,10 @@
+{"id": "e01", "response": "\\boxed{12}", "reference": "12", "human_label": "correct"}
+{"id": "e02", "response": "\\boxed{15}", "reference": "12", "human_label": "incorrect"}
+{"id": "e03", "response": "So x = 3.\nFinal answer: 3", "reference": "3", "human_label": "correct"}
+{"id": "e04", "response": "\\boxed{0.333}", "reference": "\\frac{1}{3}", "human_label": "incorrect"}
+{"id": "e05", "response": "Final answer: 1,250", "reference": "1250", "human_label": "correct"}
+{"id": "e06", "response": "\\boxed{50\\%}", "reference": "0.5", "human_label": "correct"}
+{"id": "e07", "response": "\\boxed{\\tfrac{1}{2}}", "reference": "0.5", "human_label": "correct"}
+{"id": "e08", "response": "2 + 2 = 5, so \\boxed{4}", "reference": "4", "human_label": "incorrect"}
+{"id": "e09", "response": "I'm not sure how to solve this.", "reference": "9", "human_label": "incorrect"}
+{"id": "e10", "response": "\\boxed{7} or maybe \\boxed{8}", "reference": "8", "human_label": "incorrect"}
